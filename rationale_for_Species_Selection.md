@@ -8,6 +8,8 @@ This species was selected because it provides a scientifically relevant and comp
 
 The objective is not to reproduce every biological mechanism of the species. Instead, *Drosophila melanogaster* will serve as a biological reference for constructing a simplified, evidence-based computational model.
 
+This rationale describes long-term model direction. It does not change the accepted version 0.1 specification, which uses five artificial loci rather than identified *Drosophila* genes or variants.
+
 ## 2. Scientific Justification
 
 ### 2.1. Extensive Genetic Research

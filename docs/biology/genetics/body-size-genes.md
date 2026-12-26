@@ -22,6 +22,12 @@ The purpose of this document is to identify and characterize genes and molecular
 
 The catalogue is not intended to represent every gene involved in body-size determination. It focuses on pathways with established biological importance and genes that may eventually contribute to a simplified genetic model.
 
+## 1.1. Relationship to the current model
+
+The genes and pathways described here are research background for potential future evidence-based models. They are not the five loci of the current version 0.1 model. The current model uses five symbolic diploid loci and has no assigned relationships to `InR`, `chico`, `Tor`, `ptth`, `EcR`, Hippo genes, or any other biological gene.
+
+No artificial locus should be mapped to or assigned the effect of a real gene without a separate scientific model, a defined genotype dataset, and an appropriate quantitative calibration. See [Artificial Genetic Model — Version 0.1](artificial-genetic-model-v0.1.md).
+
 ## 2. Genetic Architecture of Body Size
 
 ### 2.1. A quantitative genetic trait

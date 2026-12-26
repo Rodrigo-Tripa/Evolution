@@ -8,6 +8,8 @@
 
 This document defines the genetic representation used to generate the initial thorax-length phenotype. It is an abstract computational model inspired by basic diploid inheritance concepts. It is not a reconstruction of the actual genetic architecture of thorax length in *Drosophila melanogaster*.
 
+The accepted decisions and limitations are recorded in [Model Decisions and Limitations — Version 0.1](../../architecture/decisions-and-limitations-v0.1.md). Real genes and pathways are biological background in [Body Size Genes](body-size-genes.md), not loci in this artificial model.
+
 ## 2. Diploid loci
 
 The model contains five loci. Each locus contains two allele copies, representing a simplified diploid state. The genotype of an individual can be written as:

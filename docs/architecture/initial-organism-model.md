@@ -8,6 +8,8 @@
 
 This document defines the first organism-level model for Genome Evolution Lab. The immediate objective is not to simulate a complete animal. It is to define a small, explicit genotype-to-phenotype model that can later become one component of a population-evolution simulator.
 
+This document provides integration scope. The accepted decisions are authoritative in [Model Decisions and Limitations — Version 0.1](decisions-and-limitations-v0.1.md); genetic representation is detailed in [Artificial Genetic Model — Version 0.1](../biology/genetics/artificial-genetic-model-v0.1.md); and the equation is defined in [Genotype-to-Phenotype Function — Version 0.1](../mathematics/genotype-phenotype-function-v0.1.md).
+
 The initial organism is represented using a simplified diploid genetic state and one quantitative phenotype: thorax length. The biological reference species is *Drosophila melanogaster* because thorax length is measurable and published studies provide empirical measurements in this species.
 
 ## 2. Scope of the first model
@@ -54,6 +56,8 @@ That longer pipeline is a project objective, not functionality defined by this d
 - **Initial phenotype:** thorax length.
 - **Measurement unit:** millimetres.
 - **Reference sex for the initial calibration dataset:** female, to keep the first calibration internally consistent with the selected reference study.
+
+The 17 °C context is used as the reference rearing condition for calibration. It is not an input to the version 0.1 phenotype function. See [Thorax Length — Reference Measurement Protocol](../biology/morphology/thorax-length-reference-protocol.md).
 
 The sex choice is a modelling and dataset-consistency decision. It does not imply that males are biologically irrelevant or that the same calibration applies to both sexes.
 
