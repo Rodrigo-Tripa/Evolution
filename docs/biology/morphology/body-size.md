@@ -361,6 +361,8 @@ The specific genes and molecular pathways involved in growth will be documented 
 
 This section translates established biological knowledge into preliminary modeling decisions. The decisions below are hypotheses and design proposals for the simulator, not claims that the model reproduces the complete biology of *Drosophila melanogaster*.
 
+Version 0.1 is deliberately narrower: it models thorax length for one individual using five artificial loci, no environmental input, and no implemented developmental process. The accepted specification is in [Initial Organism Model](../../architecture/initial-organism-model.md), [Artificial Genetic Model — Version 0.1](../genetics/artificial-genetic-model-v0.1.md), and [Model Decisions and Limitations — Version 0.1](../../architecture/decisions-and-limitations-v0.1.md).
+
 ### 7.1. Phenotypic variable
 
 The initial model should represent body size through a measurable structural characteristic rather than an undefined concept of total organism size.

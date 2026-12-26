@@ -6,11 +6,41 @@
 
 Genome Evolution Lab is a long-term scientific and computational project focused on modelling the evolution of animal populations through agent-based simulations.
 
+The repository is currently in a documentation and specification stage. Version 0.1 defines an individual-level, five-locus genotype-to-thorax-length model. It does not yet implement a population, inheritance, mutation, reproduction, fitness, survival, or environmental simulation.
+
 The project aims to develop a semi-realistic computational model in which each individual possesses a simplified genome, with genetic information influencing its phenotypic and physiological characteristics. These individuals interact with an environment, experience different survival and reproductive conditions, and transmit genetic information to subsequent generations.
 
 The central objective is to investigate how genetic variation and environmental conditions influence population dynamics and evolutionary change over successive generations.
 
 Rather than attempting to reproduce the complete biological complexity of a real organism, the project focuses on constructing a scientifically grounded model based on explicit biological assumptions, mathematical relationships, and computational methods.
+
+## Documentation and Current State
+
+### Project vision
+
+The long-term vision is to develop a reproducible computational laboratory for studying genetic variation, phenotypic expression, environmental effects, and evolutionary change across generations.
+
+### Current scientific model — version 0.1
+
+The accepted version 0.1 specification is:
+
+- one virtual individual at a time;
+- *Drosophila melanogaster* as the biological reference organism;
+- female thorax length at a 17 °C reference rearing temperature as the calibration context;
+- five diploid, artificial loci with two symbolic alleles per locus;
+- complete dominance within each locus;
+- additive locus contributions with no epistasis; and
+- no environmental input in the genotype-to-phenotype function.
+
+The authoritative modelling decisions are recorded in [Model Decisions and Limitations — Version 0.1](docs/architecture/decisions-and-limitations-v0.1.md). The detailed genetic, mathematical, morphological, and calibration specifications are linked from that decision record.
+
+### Current implementation status
+
+The Python modules in `src/` and the test directories are currently empty. The project has not implemented the version 0.1 phenotype model or a working simulator. The documentation describes a specification and planned development, not verified software functionality.
+
+### Planned future capabilities
+
+Future work may add environment-dependent phenotypes, reproduction, inheritance, mutation, recombination, fitness, selection, survival, population dynamics, additional traits, and evidence-based genetic representations. These capabilities remain project objectives and are not part of version 0.1.
 
 ## Scientific Objective
 

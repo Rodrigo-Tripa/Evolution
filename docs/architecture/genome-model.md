@@ -10,6 +10,15 @@ The objective is not to reproduce the complete molecular complexity of the *Dros
 
 This document defines the general principles of the genome representation. Specific mechanisms, data structures and implementation details will be addressed in separate documents.
 
+## Development stages
+
+There are two distinct levels of specification in this repository:
+
+1. **Current version 0.1:** the artificial five-locus model in [Artificial Genetic Model — Version 0.1](../biology/genetics/artificial-genetic-model-v0.1.md) and [Genotype-to-Phenotype Function — Version 0.1](../mathematics/genotype-phenotype-function-v0.1.md). It is a deliberately simplified individual-level model and is not a representation of the real *Drosophila melanogaster* genome.
+2. **Long-term architecture:** a possible evidence-based model based on documented variants, genomic positions, chromosomes, linkage, recombination, mutation, and inheritance.
+
+The two levels are development stages, not competing simultaneous specifications. The accepted version 0.1 decisions are authoritative and are recorded in [Model Decisions and Limitations — Version 0.1](decisions-and-limitations-v0.1.md).
+
 ## 2. Biological Foundation
 
 ### 2.1. The Genome
@@ -30,7 +39,7 @@ In diploid organisms, chromosomes are generally organised into homologous pairs.
 
 This distinction is fundamental to the simulation because an individual may carry different variants at corresponding positions on its homologous chromosomes.
 
-The detailed representation of chromosomes, their organisation and their genetic positions will be defined in `chromosomal-architecture.md`.
+The detailed representation of chromosomes, their organisation and their genetic positions is not implemented. It is a planned long-term document: `chromosomal-architecture.md`.
 
 ### 2.3. Genes, Loci and Alleles
 
@@ -65,7 +74,7 @@ Aa
 aa
 ```
 
-This notation is only an illustrative example. It does not imply that the project will use artificial binary alleles or that every locus has exactly two possible variants.
+This notation is an illustrative example for a general diploid genome. It is not evidence that the version 0.1 artificial binary-locus model represents real genetic variants.
 
 The final model should represent alleles using identifiers that correspond to documented biological variants whenever sufficient evidence is available.
 
@@ -99,7 +108,7 @@ This representation is intentionally simplified. The relationship between genoty
 
 A single genetic variant may influence several characteristics, while a single characteristic may depend on multiple genes and environmental conditions.
 
-The detailed relationship between genetic variants and phenotypic traits will be defined in `genotype-phenotype-model.md`.
+The version 0.1 relationship is specified in [Genotype-to-Phenotype Function — Version 0.1](../mathematics/genotype-phenotype-function-v0.1.md). A future evidence-based genotype-to-phenotype document will need to address real variants and should be named `genotype-phenotype-model.md`; it does not exist yet.
 
 ## 5. Genetic Variation
 
@@ -163,7 +172,7 @@ The inheritance model must therefore account for:
 - Chromosomal recombination.
 - The possibility of new mutations.
 
-The precise mechanisms and assumptions will be established in `inheritance-model.md`, `recombination-model.md` and `mutation-model.md`.
+The precise mechanisms and assumptions are planned for future documents named `inheritance-model.md`, `recombination-model.md` and `mutation-model.md`. They do not exist in the current repository and are not part of version 0.1.
 
 ## 8. Modelling Principles
 
@@ -211,14 +220,15 @@ The following decisions establish the initial direction of the project.
 |---|---|
 | Reference organism | *Drosophila melanogaster* |
 | Genome type | Diploid nuclear genome |
-| Genetic representation | Based on real biological variants where evidence is available |
-| Allele representation | Identifiable variants rather than arbitrary A/a effects |
-| Genetic variation | Multiple possible alleles and variants |
-| Phenotype | Derived from genotype and environmental influences |
-| Inheritance | Biparental inheritance |
-| Recombination | To be modelled explicitly |
-| Mutation | To be modelled explicitly |
-| Genotype-phenotype relationship | Evidence-based where possible; assumptions documented |
+| Current v0.1 genetic representation | Five artificial diploid loci with symbolic `A` and `a` alleles |
+| Long-term allele representation | Identifiable documented variants where evidence is available |
+| Long-term genetic variation | Potentially multiple alleles and variants |
+| Current v0.1 phenotype | Thorax length derived from a fixed additive synthetic function |
+| Long-term phenotype | Potentially derived from genotype and environmental influences |
+| Inheritance | Planned for a future model; not implemented in v0.1 |
+| Recombination | Planned for a future model |
+| Mutation | Planned for a future model |
+| Long-term genotype-phenotype relationship | Evidence-based where possible; assumptions documented |
 
 These decisions establish the conceptual direction, not a complete biological specification. Some details remain unresolved and must be investigated before implementation.
 
@@ -241,13 +251,17 @@ These questions should not be resolved through arbitrary implementation decision
 
 This document establishes the conceptual foundation for the following architecture documents:
 
-- `chromosomal-architecture.md` — chromosome organisation, genomic positions and linkage.
-- `variant-model.md` — representation and classification of genetic variants.
-- `inheritance-model.md` — transmission of genetic information between generations.
-- `recombination-model.md` — chromosomal recombination and allele combinations.
-- `mutation-model.md` — introduction of new genetic variation.
-- `genotype-phenotype-model.md` — relationship between genetic information and phenotypic characteristics.
-- `model-assumptions.md` — explicit assumptions, simplifications and limitations.
+- [Initial Organism Model](initial-organism-model.md) — scope of the version 0.1 organism.
+- [Artificial Genetic Model — Version 0.1](../biology/genetics/artificial-genetic-model-v0.1.md) — current artificial-locus specification.
+- [Genotype-to-Phenotype Function — Version 0.1](../mathematics/genotype-phenotype-function-v0.1.md) — current mathematical function.
+- [Model Decisions and Limitations — Version 0.1](decisions-and-limitations-v0.1.md) — authoritative version 0.1 decisions.
+- `chromosomal-architecture.md` — planned chromosome organisation, genomic positions and linkage; not yet created.
+- `variant-model.md` — planned variant representation and classification; not yet created.
+- `inheritance-model.md` — planned transmission model; not yet created.
+- `recombination-model.md` — planned recombination model; not yet created.
+- `mutation-model.md` — planned mutation model; not yet created.
+- `genotype-phenotype-model.md` — planned evidence-based relationship; not yet created.
+- `model-assumptions.md` — obsolete separate name; use [Model Decisions and Limitations — Version 0.1](decisions-and-limitations-v0.1.md) for the current record.
 
 These documents should remain consistent with the principles established here.
 

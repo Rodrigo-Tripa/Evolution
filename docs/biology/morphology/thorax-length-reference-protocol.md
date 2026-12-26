@@ -8,6 +8,8 @@
 
 This document defines how thorax length is to be treated as the initial quantitative phenotype. A phenotype must have an operational definition: the same anatomical landmarks and measurement procedure must be used consistently if measurements are to be compared.
 
+This protocol supports the version 0.1 calibration context. Accepted decisions and limitations remain authoritative in [Model Decisions and Limitations — Version 0.1](../../architecture/decisions-and-limitations-v0.1.md).
+
 ## 2. Reference organism and sample scope
 
 - **Species:** *Drosophila melanogaster*.

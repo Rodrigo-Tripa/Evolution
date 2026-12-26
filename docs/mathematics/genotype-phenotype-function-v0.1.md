@@ -45,6 +45,8 @@ T(G)=T_0+\beta_1e_1+\beta_2e_2+\beta_3e_3+\beta_4e_4+\beta_5e_5.
 
 The coefficients are locus-specific and must not all be assigned the same value. They may be positive or negative. The model is additive across loci and contains no interaction terms.
 
+This equation contains no temperature, sex, age, nutrition, or genotype-by-environment term. A 17 °C rearing temperature may provide calibration context for the empirical scale, but it is not a variable in \(T(G)\). See [Model Decisions and Limitations — Version 0.1](../architecture/decisions-and-limitations-v0.1.md) and [Calibration and Validation Plan — Version 0.1](../experiments/calibration-and-validation-v0.1.md).
+
 ## 4. Interpretation
 
 \(T_0\) is the model's reference phenotype when all five loci are in the `aa` state. It is not automatically the population mean, the midpoint of a published range, or the mean of a particular experimental group. Its interpretation depends on the calibration design.

@@ -8,6 +8,8 @@
 
 This document defines how the initial genotype-to-thorax-length function should be parameterised and checked. Calibration and validation are separate tasks: calibration selects parameter values, while validation checks whether the model behaves according to its specification and whether its outputs are defensible for the intended use.
 
+The calibration procedure does not change the accepted model decisions in [Model Decisions and Limitations — Version 0.1](../architecture/decisions-and-limitations-v0.1.md). The empirical measurement definition is maintained in [Thorax Length — Reference Measurement Protocol](../biology/morphology/thorax-length-reference-protocol.md).
+
 ## 2. Parameters to calibrate
 
 The phenotype function is:
