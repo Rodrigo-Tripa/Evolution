@@ -124,6 +124,7 @@ Desktop.ini
 secrets/
 credentials/
 .local/
+NOTES/
 
 
 # ============================================================
@@ -180,10 +181,6 @@ benchmarks/output/
 # ============================================================
 # Generated scientific output
 # ============================================================
-
-# Uncomment these ONLY if you don't want generated files tracked.
-# I would NOT ignore these permanently if they contain important
-# experimental results.
 
 # results/
 # figures/
